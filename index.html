@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f8eee5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="description" content="Mayank Weds Kokil - A divine wedding celebration in Vrindavan. 18 January 2027.">
+<title>Mayank ❤️ Kokil | A Divine Wedding Story</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@400;500;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --green:#193e2c;
+ --deep:#102c25;
+ --cream:#fff9ef;
+ --gold:#c39a5c;
+ --gold-soft:#e8d0a0;
+ --rose:#d58c99;
+ --pink:#f3c3cd;
+ --red:#d92748;
+ --text:#594c3d;
+ --nav-h:68px;
+}
+*{box-sizing:border-box}
+html{
+ scroll-behavior:smooth;
+ overflow-x:clip;
+ scroll-padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 16px);
+}
+body{
+ margin:0;
+ background:var(--cream);
+ color:var(--green);
+ font-family:'DM Sans',-apple-system,BlinkMacSystemFont,sans-serif;
+ overflow-x:clip;
+ -webkit-text-size-adjust:100%;
+ -webkit-tap-highlight-color:transparent;
+}
+body.locked{
+ position:fixed;
+ inset:0;
+ width:100%;
+ overflow:hidden;
+}
+button,a{font:inherit;touch-action:manipulation}
+button{cursor:pointer;-webkit-appearance:none;appearance:none}
+img{display:block;max-width:100%}
+.hidden{display:none!important}
+.center{text-align:center}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.hindi{font-family:'Yatra One',serif}
+.container{max-width:1000px;margin:auto}
+section{position:relative;padding:68px 16px;overflow-x:clip}
+.eyebrow{
+ font-size:10px;
+ letter-spacing:2.4px;
+ text-transform:uppercase;
+ color:#a17e4d;
+}
+h2{
+ font:600 clamp(36px,9vw,64px)/1.02 'Cormorant Garamond',Georgia,serif;
+ margin:14px 0;
+ overflow-wrap:anywhere;
+}
+p{line-height:1.72;overflow-wrap:anywhere}
+.flower{
+ color:var(--rose);
+ font-size:clamp(19px,5vw,24px);
+ letter-spacing:5px;
+}
+.btn{
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ min-height:48px;
+ border:1px solid var(--gold);
+ border-radius:40px;
+ background:var(--green);
+ color:#fff;
+ padding:14px 26px;
+ font-size:11px;
+ font-weight:600;
+ letter-spacing:1.4px;
+ transition:transform .2s ease,opacity .2s ease;
+ text-decoration:none;
+ box-shadow:0 8px 24px rgba(23,61,44,.14);
+}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.7;cursor:default;transform:none}
+
+/* ==================================
+   PAGE 1: ROYAL RIBBON INVITATION
+================================== */
+#opening{
+ min-height:100svh;
+ min-height:-webkit-fill-available;
+ width:100%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:max(14px,env(safe-area-inset-top)) 12px max(18px,env(safe-area-inset-bottom));
+ background:radial-gradient(ellipse at 50% 30%,#fffefa 0%,#f8e9df 60%,#ead9c6 100%);
+}
+#opening:before,#opening:after{
+ content:"";
+ position:absolute;
+ width:300px;height:300px;
+ border:1px solid #c6a36d;
+ border-radius:50%;
+ opacity:.28;
+ pointer-events:none;
+}
+#opening:before{top:-200px;left:-150px}
+#opening:after{bottom:-200px;right:-150px}
+
+.opening-frame{
+ width:min(100%,430px);
+ padding:34px 16px 58px;
+ text-align:center;
+ position:relative;
+ border:2px solid #c6a36b;
+ border-radius:min(210px,45vw) min(210px,45vw) 18px 18px;
+ background:linear-gradient(180deg,#fffdf8,#f7eadb);
+ box-shadow:0 20px 60px rgba(113,83,49,.16);
+ overflow:hidden;
+}
+.opening-frame:before{
+ content:"";
+ position:absolute;
+ inset:9px;
+ border:1px solid #d5b67e;
+ border-radius:min(198px,42vw) min(198px,42vw) 12px 12px;
+ pointer-events:none;
+}
+.opening-frame>*{position:relative;z-index:1}
+.top-blessing{font-family:'Yatra One',serif;font-size:clamp(19px,5.2vw,23px);color:#a37c42}
+.opening-peacock{font-size:32px;margin:8px 0;animation:peacockFloat 3s ease-in-out infinite}
+.royal-logo{width:96px;height:90px;object-fit:contain;margin:8px auto;isolation:isolate;mix-blend-mode:multiply}
+.royal-label{font-size:9px;letter-spacing:2.4px;color:#a47c49;margin:10px 0}
+
+.royal-names{
+ font:600 clamp(44px,12.5vw,70px)/1.06 'Cormorant Garamond',Georgia,serif;
+ color:#193c2b;
+ margin:16px 0 20px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:4px;
+}
+.royal-names span{
+ display:block;
+ font-size:clamp(22px,6vw,28px);
+ line-height:1.25;
+ color:#bd7882;
+ font-style:italic;
+ margin:2px 0;
+}
+
+.royal-date{
+ letter-spacing:2px;
+ font-size:clamp(11px,3.1vw,13px);
+ font-weight:700;
+ color:#7a5828;
+ margin:8px 0;
+}
+.royal-message{font:italic clamp(18px,4.8vw,21px) 'Cormorant Garamond',Georgia,serif;color:#725b49;line-height:1.45;margin:12px 0}
+
+.ribbon-area{
+ height:104px;
+ margin:14px -16px 0;
+ position:relative;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+.ribbon-bow{
+ position:relative;
+ z-index:3;
+ width:144px;
+ height:98px;
+ border:0;
+ background:transparent;
+ padding:0;
+}
+.bow-loop{
+ position:absolute;
+ width:66px;height:50px;top:14px;
+ background:linear-gradient(145deg,#f6b6bd,#c87583);
+ border:2px solid #f9d6d4;
+ box-shadow:0 5px 14px rgba(140,69,83,.18);
+ transition:transform .9s ease,opacity .9s ease;
+ -webkit-transform:translateZ(0);
+}
+.left-loop{left:4px;border-radius:55% 15% 55% 15%;transform:rotate(25deg)}
+.right-loop{right:4px;border-radius:15% 55% 15% 55%;transform:rotate(-25deg)}
+.bow-knot{
+ position:absolute;z-index:5;top:29px;left:52px;
+ width:40px;height:40px;border-radius:50%;
+ background:#f9edda;border:3px double #b88c4e;overflow:hidden;
+ transition:transform .7s ease,opacity .7s ease;
+}
+.bow-knot img{width:100%;height:100%;object-fit:cover}
+.ribbon-tail{
+ position:absolute;height:27px;width:65%;top:46px;
+ background:linear-gradient(90deg,#e9a4ae,#c77582,#e9a4ae);
+ box-shadow:0 5px 15px rgba(139,61,76,.16);
+ transition:transform .9s ease,opacity .9s ease;
+}
+.left-tail{left:-5%;transform:rotate(3deg)}
+.right-tail{right:-5%;transform:rotate(-3deg)}
+.ribbon-area.untied .left-loop{transform:translate(-85px,-30px) rotate(-90deg);opacity:0}
+.ribbon-area.untied .right-loop{transform:translate(85px,-30px) rotate(90deg);opacity:0}
+.ribbon-area.untied .bow-knot{transform:scale(0);opacity:0}
+.ribbon-area.untied .left-tail{transform:translateX(-100%);opacity:0}
+.ribbon-area.untied .right-tail{transform:translateX(100%);opacity:0}
+.ribbon-instruction{font-size:11px;letter-spacing:1.4px;color:#a8796d;animation:blink 1.4s infinite;margin-top:4px}
+.opening-bottom{position:absolute;bottom:18px;left:0;right:0;font-size:9px;letter-spacing:2.4px;color:#9e8058}
+@keyframes peacockFloat{50%{transform:translateY(-7px) rotate(3deg)}}
+@keyframes blink{50%{opacity:.45}}
+
+/* ==================================
+   PAGE 2: ENVELOPE
+================================== */
+#envelopePage{
+ min-height:100svh;
+ min-height:-webkit-fill-available;
+ width:100%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ background:radial-gradient(circle,#fffdf7,#eee0ce);
+ padding:24px 16px;
+}
+.envelopeArea{width:min(100%,430px);text-align:center;padding:12px 6px}
+.envelope{
+ width:min(86vw,320px);
+ height:205px;
+ position:relative;
+ margin:28px auto;
+ background:#e9d8b8;
+ border:1px solid #bda278;
+ box-shadow:0 20px 45px rgba(77,60,37,.14);
+ cursor:pointer;
+ -webkit-perspective:800px;
+ perspective:800px;
+ touch-action:manipulation;
+ -webkit-user-select:none;
+ user-select:none;
+}
+.envelope:before{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:
+  linear-gradient(145deg,transparent 49%,#cbb895 50%,transparent 51%),
+  linear-gradient(215deg,transparent 49%,#cbb895 50%,transparent 51%);
+}
+.envelope-glow{
+ position:absolute;left:50%;top:50%;width:140px;height:140px;
+ transform:translate(-50%,-50%) scale(.2);
+ border-radius:50%;
+ background:radial-gradient(circle,#fff5c4 0%,rgba(240,185,90,.4) 55%,transparent 75%);
+ opacity:0;pointer-events:none;transition:transform .9s ease,opacity .9s ease;z-index:2;
+}
+.envelope.open .envelope-glow{opacity:1;transform:translate(-50%,-95%) scale(1.8)}
+.flap{
+ position:absolute;inset:0;background:#f4e8d2;
+ -webkit-clip-path:polygon(0 0,100% 0,50% 66%);
+ clip-path:polygon(0 0,100% 0,50% 66%);
+ -webkit-transform-origin:top;
+ transform-origin:top;
+ transition:transform .9s cubic-bezier(.4,0,.2,1);
+ z-index:3;pointer-events:none;
+ -webkit-backface-visibility:hidden;
+ backface-visibility:hidden;
+}
+.seal{
+ position:absolute;z-index:5;width:92px;height:92px;left:50%;top:48%;
+ transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;
+ background:#fffaf0;border:4px double #b9955e;box-shadow:0 0 20px rgba(210,169,94,.35);
+ transition:transform .45s ease,opacity .45s ease;padding:0;
+}
+.seal img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.4);pointer-events:none}
+.envelopeHint{font-size:10px;letter-spacing:2px;color:#96794f}
+
+/* ==================================
+   PAGE 3: DIVYA ROOP GANESH JI
+================================== */
+#ganeshReveal{
+ min-height:100svh;
+ min-height:-webkit-fill-available;
+ width:100%;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:20px 14px;
+ background:radial-gradient(ellipse at center,#fffdf0 0%,#f8e3ba 55%,#eed19e 100%);
+}
+.ganesh-content{
+ position:relative;
+ width:min(100%,440px);
+ text-align:center;
+ padding:30px 16px;
+ border:1.5px solid #c7a267;
+ border-radius:min(210px,44vw) min(210px,44vw) 20px 20px;
+ background:rgba(255,250,240,.96);
+ box-shadow:0 20px 70px rgba(185,133,44,.25);
+ animation:divyaEntry 1s cubic-bezier(.22,1,.36,1) both;
+}
+.ganesh-top{font-family:'Yatra One',serif;font-size:clamp(18px,5vw,22px);color:#9b6930}
+.ganesh-aura-wrap{
+ position:relative;
+ width:min(70vw,250px);
+ height:235px;
+ margin:16px auto;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+}
+.ganesh-halo{
+ position:absolute;
+ width:210px;height:210px;
+ border-radius:50%;
+ background:conic-gradient(from 0deg,rgba(255,233,168,.35),rgba(247,185,85,.2),rgba(255,246,214,.55),rgba(247,185,85,.2),rgba(255,233,168,.35));
+ animation:haloSpin 18s linear infinite;
+}
+.ganesh-picture{
+ position:relative;z-index:2;
+ width:100%;height:100%;
+ animation:ganeshFloat 4s ease-in-out infinite;
+}
+.ganesh-picture img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 20px rgba(184,118,28,.32))}
+.ganesh-fallback{display:none;width:100%;height:100%;align-items:center;justify-content:center;font-size:100px}
+.ganesh-title{font-size:clamp(23px,6.5vw,28px);color:#a36f35}
+.ganesh-mantra{margin:14px auto;font:clamp(17px,4.8vw,20px)/1.8 'Yatra One',serif;color:#75512e}
+.ganesh-mantra p{margin:0;opacity:0;animation:mantraAppear .65s forwards}
+.ganesh-mantra p:nth-child(1){animation-delay:.25s}
+.ganesh-mantra p:nth-child(2){animation-delay:.55s}
+.ganesh-mantra p:nth-child(3){animation-delay:.85s}
+.ganesh-mantra p:nth-child(4){animation-delay:1.15s}
+.ganesh-blessing{font:italic clamp(17px,4.8vw,20px)/1.55 'Cormorant Garamond',Georgia,serif;color:#80654a}
+.ganesh-divider{font-size:20px;color:#bf9457;margin:12px 0}
+.divine-button{
+ display:inline-flex;align-items:center;justify-content:center;gap:6px;
+ min-height:50px;border:1px solid #bd9459;
+ background:linear-gradient(120deg,#234a35,#173b2a);
+ color:#fff8e8;padding:15px 26px;border-radius:40px;
+ font-size:11px;font-weight:600;letter-spacing:1.2px;margin-top:8px;
+}
+.divine-button span{color:#ff9daa}
+@keyframes divyaEntry{from{opacity:0;transform:translateY(36px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes haloSpin{to{transform:rotate(360deg)}}
+@keyframes ganeshFloat{50%{transform:translateY(-7px)}}
+@keyframes mantraAppear{to{opacity:1}}
+
+/* ==================================
+   MAIN WEDDING WEBSITE
+================================== */
+.hero-strip{background:#173b2a;color:#fff5e3;text-align:center;padding:14px 10px;font-size:10px;letter-spacing:2px}
+
+/* PAGE 4: COUNTDOWN REVEAL */
+#countdownSection{background:linear-gradient(180deg,#fffaf1,#f7ebdf);text-align:center}
+.reveal-step{
+ opacity:0;
+ transform:translateY(24px);
+ transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1);
+}
+.reveal-step.visible{opacity:1;transform:translateY(0)}
+.date-badge{
+ display:inline-block;
+ margin:10px auto 6px;
+ padding:10px 22px;
+ border:1.5px solid #c9a76c;
+ border-radius:40px;
+ background:#fffdf7;
+ color:#6e4e20;
+ font:700 clamp(19px,5.2vw,25px) 'Cormorant Garamond',Georgia,serif;
+ box-shadow:0 8px 24px rgba(120,90,43,.08);
+}
+.countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:460px;margin:24px auto}
+.count{
+ padding:14px 6px;background:#fffaf0;border:1px solid #d9c49b;border-radius:14px;
+ box-shadow:0 8px 20px rgba(85,67,39,.07);
+ opacity:0;transform:translateY(20px);
+ transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1);
+}
+.count.visible{opacity:1;transform:translateY(0)}
+.count strong{display:block;font:700 clamp(26px,7.5vw,38px) 'Cormorant Garamond',Georgia,serif;color:#214632}
+.count span{font-size:9px;font-weight:700;letter-spacing:1.1px;color:#8c6e42}
+
+/* PAGE 5: TOGETHER FOREVER */
+#couple{
+ background:
+  radial-gradient(circle at 12% 18%,rgba(247,231,200,.35) 0%,transparent 36%),
+  radial-gradient(circle at 88% 82%,rgba(205,225,210,.35) 0%,transparent 38%),
+  linear-gradient(180deg,#fffdf7,#f3f0e4);
+ text-align:center;
+}
+.couple-intro{max-width:620px;margin:0 auto;font:italic clamp(18px,5vw,22px) 'Cormorant Garamond',Georgia,serif;color:#735c46}
+.coupleStage{max-width:820px;margin:30px auto;display:grid;grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);align-items:center;gap:8px}
+.person{
+ position:relative;
+ opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.22,1,.36,1);
+ padding:30px 10px 24px;
+ background:linear-gradient(180deg,#fffdf6,#efe4cc);
+ border:1.5px solid #c9a76c;
+ border-radius:160px 160px 20px 20px;
+ box-shadow:0 14px 34px rgba(64,53,28,.09);
+}
+.person:before{
+ content:"";position:absolute;inset:7px;
+ border:1px dashed #d5b982;
+ border-radius:152px 152px 14px 14px;
+ pointer-events:none;
+}
+.person.visible{opacity:1;transform:translateY(0)}
+.person-symbol{font-size:24px;margin-bottom:4px}
+.person h3{
+ font:600 clamp(30px,8.2vw,54px)/1.05 'Cormorant Garamond',Georgia,serif;
+ color:#163b2b;
+ margin:8px 0 6px;
+}
+.person small{display:block;font-size:11px;line-height:1.7;color:#66543f}
+.loveHeart{
+ display:flex;flex-direction:column;align-items:center;gap:3px;
+ font-size:32px;color:var(--red);opacity:0;transform:scale(.3);transition:opacity .7s ease,transform .7s ease;
+}
+.loveHeart small{font:italic 12px 'Cormorant Garamond',Georgia,serif;color:#9f6b47}
+.loveHeart.visible{opacity:1;transform:scale(1);animation:heartBeat 1.4s infinite}
+@keyframes heartBeat{50%{transform:scale(1.14)}}
+
+.familyCards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.familyCard{
+ opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease;
+ background:#fffaf0;padding:20px 12px;border:1px solid #d9c59d;border-radius:16px;font-size:12px;line-height:1.75;
+ box-shadow:0 8px 24px rgba(77,61,32,.06);
+}
+.familyCard.visible{opacity:1;transform:translateY(0)}
+.familyCard h3{font:600 clamp(19px,5vw,23px) 'Cormorant Garamond',Georgia,serif;margin:6px 0;color:#193e2c}
+.hashtag{margin-top:24px;color:#b86f7b;letter-spacing:2.4px;font-size:13px;font-weight:700}
+
+/* VRINDAVAN DREAM SCENE */
+.vrindavan-dream{padding:0;background:#102b2a;color:#fff8e8}
+.dream-image{
+ width:100%;
+ height:clamp(240px,52vw,420px);
+ background:url('assets/radha-krishna-vrindavan.webp') center/cover no-repeat,linear-gradient(145deg,#1d4947,#102b2a);
+}
+.dream-content{max-width:680px;margin:0 auto;padding:34px 18px 132px;text-align:center}
+.dream-content .eyebrow{color:#f3d8a4}
+.dream-content h2{color:#fff0d1}
+.dream-content p{color:#f4e4c6;font:clamp(18px,5vw,22px) 'Cormorant Garamond',Georgia,serif}
+.vrindavan-symbols{font-size:30px;display:flex;justify-content:center;gap:22px;margin:18px 0}
+.yamuna{position:absolute;height:106px;left:0;right:0;bottom:-10px;overflow:hidden;background:linear-gradient(180deg,#376b76,#17434d,#102d38);border-radius:50% 50% 0 0 / 15% 15% 0 0}
+.water-line{position:absolute;left:-20%;top:20px;width:140%;height:55px;border-top:2px solid rgba(165,213,203,.35);border-radius:50%;animation:riverFlow 7s linear infinite}
+.water-line.second{top:45px;animation-duration:11s;animation-direction:reverse}
+.diya{position:absolute;bottom:20px;font-size:22px;animation:floatDiya 9s linear infinite}
+@keyframes riverFlow{to{transform:translateX(10%)}}
+@keyframes floatDiya{from{transform:translate(0,0) rotate(-5deg)}to{transform:translate(105vw,-24px) rotate(8deg)}}
+
+/* SPLIT BRIDE & GROOM */
+#twoSouls{padding:0;background:#102b2a}
+.split-showcase{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.split-panel{display:flex;flex-direction:column;background:#132f29}
+.split-photo{width:100%;height:clamp(240px,45vw,360px);background-size:cover;background-position:center}
+.bride-photo{background-image:url('assets/bride-bg.jpg'),linear-gradient(145deg,#5a2c3a,#241219)}
+.groom-photo{background-image:url('assets/groom-bg.jpg'),linear-gradient(145deg,#1d4234,#0e241c)}
+.split-text{padding:28px 20px 34px;text-align:center;color:#fff9ed;flex:1;display:flex;flex-direction:column;justify-content:center}
+.bride-panel .split-text{background:#2d1720}
+.groom-panel .split-text{background:#122e25}
+.split-text .eyebrow{color:#f0d29c}
+.split-text h3{font:600 clamp(26px,6vw,38px)/1.08 'Cormorant Garamond',Georgia,serif;margin:8px 0;color:#fff}
+.split-text p{font:italic clamp(17px,4.5vw,21px)/1.6 'Cormorant Garamond',Georgia,serif;color:#f4e6cf;margin:0 auto;max-width:380px}
+
+/* CELEBRATIONS */
+#events{background:#f8f2e7;text-align:center}
+.events-date-eyebrow{font-weight:700;color:#6e4e20}
+.brahma{max-width:650px;margin:24px auto;padding:26px 16px;background:#fffaf0;border:1px solid #c8a76e;border-radius:22px;box-shadow:0 14px 32px rgba(108,84,32,.1)}
+.brahmaIcon{font-size:60px;animation:peacockFloat 3s infinite}
+.brahma h3{font:600 clamp(26px,7vw,34px) 'Cormorant Garamond',Georgia,serif}
+.brahma p{color:#786650}
+.eventList{max-width:760px;margin:28px auto;display:grid;gap:18px}
+.event{
+ overflow:hidden;text-align:left;border-radius:20px;border:1px solid #dfd0b8;
+ opacity:0;visibility:hidden;transform:translateY(32px) scale(.97);
+ transition:opacity .65s ease,transform .7s cubic-bezier(.22,1,.36,1),visibility .65s;
+ box-shadow:0 12px 30px rgba(51,36,20,.1);
+}
+.event.show{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.event-photo{width:100%;height:190px;object-fit:cover;background:#e6d9c4}
+.event-body{padding:20px 16px}
+.event h3{font:600 clamp(26px,7vw,34px) 'Cormorant Garamond',Georgia,serif;margin:6px 0}
+.event small{letter-spacing:1.6px;font-size:10.5px;font-weight:700;display:block;color:#4f3e2b}
+.event p{font-size:13.5px;margin:8px 0 0}
+.eventTime{font-weight:700;color:#1b4228;font-size:14.5px}
+.haldi{background:#f9e0e9}.ramayana{background:#e9e0f5}.sangeet{background:#dfe8fa}
+.jaymala{background:#f7e2d0}.phera{background:#e2ecdc}.reception{background:#f3e5c9}
+.dressCode{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.dress{padding:14px 10px;border-radius:14px;text-align:center}
+.girls{background:#f4bfcf}.boys{background:#f1eee5}
+.dress strong{display:block;font-size:12px}
+.dress h4{font:600 21px 'Cormorant Garamond',Georgia,serif;margin:4px 0}
+
+/* VENUE */
+#venue{background:#e9eee4;text-align:center}
+.venueCard{background:#fffdf7;border:1px solid #d0d8c8;border-radius:22px;padding:28px 16px;max-width:650px;margin:24px auto;box-shadow:0 14px 36px rgba(35,68,43,.08)}
+.venueCard h3{font:600 clamp(30px,8vw,38px) 'Cormorant Garamond',Georgia,serif}
+.temple{font-size:60px}
+
+/* GALLERY */
+#gallery{background:#fffaf2;text-align:center}
+.reelWindow{
+ overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+ width:100%;margin:24px auto;
+ -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+ mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);
+}
+.reelWindow::-webkit-scrollbar{display:none}
+.reelTrack{display:flex;width:max-content;gap:14px;animation:reel 36s linear infinite;-webkit-transform:translateZ(0)}
+.reelWindow:hover .reelTrack,.reelWindow:focus-within .reelTrack,.reelWindow:active .reelTrack{animation-play-state:paused}
+.reelTrack img{
+ width:205px;height:275px;object-fit:cover;border-radius:14px;cursor:pointer;
+ border:4px solid #fff;box-shadow:0 10px 25px rgba(0,0,0,.12);background:#f0e3d3;flex:0 0 auto;
+}
+@keyframes reel{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.gallery-caption{font:italic clamp(19px,5.5vw,24px) 'Cormorant Garamond',Georgia,serif;color:#a56d72}
+
+/* CLOSING */
+#closing{
+ background:#173b2a;color:#fff8e9;
+ padding:72px 18px calc(var(--nav-h) + env(safe-area-inset-bottom) + 28px);
+ text-align:center;
+}
+#closing h2{color:#fff}
+#closing .eyebrow{color:#d9bc8c}
+#closing p{color:#e7d8c0}
+.closing-logo{width:92px;height:82px;object-fit:contain;margin:0 auto 12px;isolation:isolate;mix-blend-mode:screen}
+.closing-heart{font-size:44px;color:#ff3158;animation:heartBeat 1.3s infinite}
+.signature{font:italic 23px 'Cormorant Garamond',Georgia,serif;color:#e8d0a5}
+
+/* BOTTOM NAVIGATION */
+#navigation{
+ position:fixed;bottom:0;left:0;right:0;z-index:50;
+ display:flex;justify-content:space-around;
+ min-height:var(--nav-h);
+ padding:8px 4px calc(8px + env(safe-area-inset-bottom));
+ background:rgba(255,253,242,.95);
+ -webkit-backdrop-filter:blur(12px);
+ backdrop-filter:blur(12px);
+ border-top:1px solid #ded3bd;
+}
+#navigation a{
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ font-size:9px;letter-spacing:.4px;text-decoration:none;color:#173b2a;flex:1;min-height:44px;
+}
+#navigation span{font-size:17px;margin-bottom:2px}
+
+/* FLOATING AUDIO BUTTON */
+.music-toggle{
+ position:fixed;
+ right:12px;
+ top:max(12px,env(safe-area-inset-top));
+ z-index:60;
+ display:inline-flex;
+ align-items:center;
+ gap:6px;
+ min-height:42px;
+ padding:8px 13px;
+ border:1px solid var(--gold);
+ border-radius:40px;
+ background:rgba(23,59,42,.92);
+ color:#fff8e8;
+ font-size:10px;
+ font-weight:600;
+ letter-spacing:1.3px;
+ text-transform:uppercase;
+ -webkit-backdrop-filter:blur(10px);
+ backdrop-filter:blur(10px);
+ box-shadow:0 10px 26px rgba(16,44,37,.25);
+ transition:transform .2s ease,opacity .25s ease;
+}
+.music-toggle:active{transform:scale(.96)}
+.music-toggle.muted{background:rgba(255,253,242,.94);color:#173b2a}
+
+.petal{position:fixed;top:-35px;z-index:90;pointer-events:none;animation:fall 8s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg);opacity:0}}
+
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(16,19,14,.95);display:none;align-items:center;justify-content:center;padding:20px}
+.lightbox.active{display:flex}
+.lightbox img{max-width:95vw;max-height:80svh;object-fit:contain;border:5px solid #fff;border-radius:8px}
+.lightbox button{position:absolute;right:16px;top:max(16px,env(safe-area-inset-top));background:#fff;color:#10130e;border:0;border-radius:50%;width:44px;height:44px;font-size:24px}
+
+@media(max-width:680px){.split-showcase{grid-template-columns:1fr}}
+@media(max-width:480px){
+ .coupleStage{grid-template-columns:minmax(0,1fr) 38px minmax(0,1fr);gap:5px}
+ .person{padding:24px 6px 20px}
+ .person small{font-size:10px;line-height:1.5}
+ .loveHeart{font-size:24px}
+ .familyCards{grid-template-columns:1fr;gap:10px}
+ .dressCode{grid-template-columns:1fr}
+ .reelTrack img{width:185px;height:248px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{
+  animation-duration:.01ms!important;
+  animation-iteration-count:1!important;
+  transition-duration:.01ms!important;
+  scroll-behavior:auto!important;
+ }
+}
+
+/* MOBILE-FIRST REFINEMENTS */
+html { width:100%; max-width:100%; }
+body { min-width:320px; }
+.container { width:min(100%, 1000px); padding-inline:clamp(4px, 2vw, 18px); }
+section { padding:clamp(46px, 8vw, 68px) clamp(14px, 4vw, 24px); }
+button, .btn, .divine-button { min-height:48px; }
+a, button { -webkit-tap-highlight-color:transparent; }
+#opening, #envelopePage, #ganeshReveal { min-height:100svh; min-height:100dvh; }
+.opening-frame { width:min(100%, 430px); padding:clamp(26px, 6vh, 38px) clamp(13px, 4vw, 22px) 62px; }
+.royal-label, .royal-date, .ribbon-instruction { overflow-wrap:anywhere; }
+.ganesh-content { width:min(100%, 440px); }
+.ganesh-aura-wrap { width:min(64vw, 250px); height:min(60vw, 235px); min-height:180px; }
+.ganesh-halo { width:min(54vw, 210px); height:min(54vw, 210px); }
+.countdown { width:min(100%, 460px); }
+.coupleStage { width:min(100%, 820px); }
+.person { min-width:0; }
+.familyCard, .venueCard, .brahma, .event-body { min-width:0; }
+.event-photo { display:block; }
+.dream-content { padding-bottom:145px; }
+.split-photo { min-height:220px; }
+.reelWindow { touch-action:pan-x; }
+#navigation { padding-left:max(4px, env(safe-area-inset-left)); padding-right:max(4px, env(safe-area-inset-right)); }
+#navigation a { min-width:0; font-size:clamp(8px, 2.2vw, 10px); }
+#navigation span { font-size:18px; }
+.music-toggle { right:max(10px, env(safe-area-inset-right)); }
+#closing { padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 34px); }
+.lightbox { padding: max(16px, env(safe-area-inset-top)) 12px max(16px, env(safe-area-inset-bottom)); }
+.lightbox img { max-width:100%; max-height:82dvh; }
+
+/* Small phones */
+@media (max-width:600px) {
+  :root { --nav-h:64px; }
+  section { padding-top:48px; padding-bottom:48px; }
+  #opening { padding: max(12px, env(safe-area-inset-top)) 10px max(14px, env(safe-area-inset-bottom)); }
+  .opening-frame { border-radius: min(150px, 38vw) min(150px, 38vw) 16px 16px; }
+  .opening-frame:before { border-radius: min(140px, 35vw) min(140px, 35vw) 10px 10px; }
+  .royal-logo { width:78px; height:74px; }
+  .royal-names { font-size:clamp(42px, 14vw, 62px); margin:12px 0 14px; }
+  .royal-date { letter-spacing:1px; font-size:10px; }
+  .royal-message { font-size:19px; }
+  .ribbon-area { margin-inline:-12px; }
+  .opening-bottom { bottom:14px; font-size:8px; }
+  .envelopeArea { padding-inline:0; }
+  .envelope { width:min(82vw, 320px); height:clamp(165px, 48vw, 205px); }
+  .seal { width:78px; height:78px; }
+  .ganesh-content { padding:26px 14px; border-radius: min(150px, 38vw) min(150px, 38vw) 18px 18px; }
+  .ganesh-mantra { font-size:17px; }
+  .ganesh-blessing { font-size:18px; }
+  .divine-button, .btn { width:100%; max-width:340px; padding:14px 16px; letter-spacing:1px; }
+  .hero-strip { font-size:9px; letter-spacing:1.1px; line-height:1.6; }
+  h2 { font-size:clamp(34px, 10vw, 48px); }
+  .eyebrow { font-size:9px; letter-spacing:1.6px; line-height:1.6; }
+  .date-badge { max-width:100%; padding:10px 14px; font-size:19px; }
+  .countdown { gap:6px; margin:20px auto; }
+  .count { padding:12px 3px; border-radius:11px; }
+  .count strong { font-size:clamp(25px, 8vw, 34px); }
+  .count span { font-size:8px; letter-spacing:.6px; }
+  .coupleStage { grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr); gap:4px; margin:24px auto; }
+  .person { padding:22px 5px 18px; border-radius:100px 100px 16px 16px; }
+  .person h3 { font-size:clamp(27px, 8vw, 38px); }
+  .person small { font-size:9px; overflow-wrap:anywhere; }
+  .person .eyebrow { font-size:8px; letter-spacing:1px; }
+  .loveHeart { font-size:21px; }
+  .loveHeart small { font-size:9px; }
+  .familyCards { grid-template-columns:1fr; }
+  .familyCard { padding:18px 12px; }
+  .dream-image { height:clamp(220px, 68vw, 330px); }
+  .dream-content { padding:28px 16px 142px; }
+  .dream-content h2 { font-size:clamp(34px, 10vw, 46px); }
+  .dream-content p { font-size:19px; }
+  .yamuna { height:90px; }
+  .split-showcase { grid-template-columns:1fr; }
+  .split-photo { height:clamp(240px, 72vw, 360px); }
+  .split-text { padding:24px 18px 28px; }
+  .eventList { gap:14px; }
+  .event { border-radius:16px; }
+  .event-photo { height:clamp(150px, 48vw, 205px); }
+  .event-body { padding:17px 14px; }
+  .event small { font-size:9px; letter-spacing:1px; }
+  .event h3 { font-size:28px; }
+  .event p { font-size:14px; }
+  .dressCode { grid-template-columns:1fr; }
+  .venueCard { padding:24px 14px; }
+  .venueCard h3 { font-size:32px; }
+  .reelTrack { gap:10px; }
+  .reelTrack img { width:min(68vw, 190px); height:min(90vw, 250px); }
+  #navigation { min-height:var(--nav-h); padding-top:5px; padding-bottom:calc(5px + env(safe-area-inset-bottom)); }
+  #navigation a { font-size:7.5px; letter-spacing:0; }
+  #navigation span { font-size:16px; margin-bottom:1px; }
+  .music-toggle { min-height:40px; padding:7px 10px; font-size:9px; }
+  #closing h2 { font-size:clamp(34px, 10vw, 46px); }
+  #closing .serif { font-size:21px !important; }
+}
+
+/* Very narrow devices */
+@media (max-width:360px) {
+  .coupleStage { grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr); gap:2px; }
+  .person { padding-inline:3px; }
+  .person h3 { font-size:25px; }
+  .person small { font-size:8px; }
+  #navigation a { font-size:7px; }
+  #navigation span { font-size:15px; }
+  .royal-date { font-size:9px; }
+}
+
+/* Landscape phones: avoid oversized intro cards */
+@media (max-height:520px) and (orientation:landscape) {
+  #opening, #envelopePage, #ganeshReveal { min-height:100svh; align-items:flex-start; }
+  .opening-frame { padding-top:16px; padding-bottom:52px; }
+  .opening-peacock { margin:2px 0; }
+  .royal-logo { width:58px; height:54px; }
+  .royal-names { margin:6px 0; font-size:38px; }
+  .ribbon-area { height:72px; margin-top:4px; }
+  .ganesh-content { padding:16px; }
+  .ganesh-aura-wrap { height:130px; min-height:130px; margin:8px auto; }
+}
+
+
+
+/* PAGE 3 FIX: keep the Ganesh invitation button reachable on short screens */
+#ganeshReveal {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: max(18px, env(safe-area-inset-top));
+  padding-bottom: max(24px, env(safe-area-inset-bottom));
+}
+#ganeshReveal .ganesh-content {
+  flex: 0 0 auto;
+  margin: auto;
+}
+#ganeshReveal .divine-button {
+  position: relative;
+  z-index: 5;
+  display: inline-flex;
+  visibility: visible;
+  opacity: 1;
+  margin-bottom: 8px;
+}
+@media (max-height: 700px) {
+  #ganeshReveal { padding-top: 12px; padding-bottom: 18px; }
+  #ganeshReveal .ganesh-content { padding-top: 18px; padding-bottom: 20px; }
+  #ganeshReveal .ganesh-aura-wrap {
+    height: 155px;
+    min-height: 155px;
+    margin: 8px auto;
+  }
+  #ganeshReveal .ganesh-halo { width: 145px; height: 145px; }
+  #ganeshReveal .ganesh-mantra { margin: 8px auto; line-height: 1.55; }
+  #ganeshReveal .ganesh-blessing { margin: 8px auto; }
+}
+@media (max-width: 600px) {
+  #ganeshReveal .divine-button {
+    width: 100%;
+    max-width: 340px;
+    min-height: 52px;
+    white-space: normal;
+  }
+}
+
+</style>
+</head>
+
+<body class="locked">
+
+<!-- PAGE 1: OPENING RIBBON -->
+<section id="opening">
+ <div class="opening-frame">
+  <div class="top-blessing">॥ श्री राधे ॥</div>
+  <div class="opening-peacock">🦚</div>
+  <img src="logo.webp" class="royal-logo" alt="Kokil and Mayank wedding monogram">
+  <div class="royal-label">A DIVINE WEDDING CELEBRATION</div>
+  <h1 class="royal-names">
+   Mayank
+   <span>Weds</span>
+   Kokil
+  </h1>
+  <div class="flower">✿ ❀ ✿</div>
+  <div class="royal-date"><strong>MONDAY · 18 · JANUARY · 2027</strong></div>
+  <p class="royal-message">Two hearts, two families,<br>one eternal blessing.</p>
+
+  <div class="ribbon-area" id="ribbonArea">
+   <div class="ribbon-tail left-tail"></div>
+   <div class="ribbon-tail right-tail"></div>
+   <button type="button" class="ribbon-bow" onclick="untieRibbon()" aria-label="Untie wedding invitation ribbon">
+    <span class="bow-loop left-loop"></span>
+    <span class="bow-loop right-loop"></span>
+    <span class="bow-knot"><img src="logo.webp" alt="badge"></span>
+   </button>
+  </div>
+
+  <p class="ribbon-instruction" id="ribbonInstruction">✧ TAP THE BADGE TO UNTIE YOUR INVITATION ✧</p>
+  <div class="opening-bottom">WITH LOVE · AGRAWAL FAMILY</div>
+ </div>
+</section>
+
+<!-- PAGE 2: ENVELOPE -->
+<section id="envelopePage" class="hidden">
+ <div class="envelopeArea">
+  <div class="eyebrow">A personal invitation for you</div>
+  <div class="flower">✿ ❀ ✿</div>
+  <h2 class="serif">With Love &amp; Blessings</h2>
+  <p class="serif" style="font-size:21px;color:#987647">A little envelope, a lifetime of memories.</p>
+  <div class="envelope" id="envelope" onclick="openEnvelope()">
+   <div class="envelope-glow"></div>
+   <div class="flap"></div>
+   <button type="button" class="seal" aria-label="Open wedding envelope" onclick="openEnvelope(event)">
+    <img src="logo.webp" alt="K M wedding seal">
+   </button>
+  </div>
+  <p class="envelopeHint" id="envelopeHint">✧ TAP THE BADGE TO OPEN ✧</p>
+  <p class="serif" style="font-size:19px;color:#96794f">Something divine awaits inside...</p>
+ </div>
+</section>
+
+<!-- PAGE 3: DIVYA ROOP GANESH JI -->
+<section id="ganeshReveal" class="hidden">
+ <div class="ganesh-content">
+  <div class="ganesh-top">॥ श्री गणेशाय नमः ॥</div>
+  <div class="flower">✧ ❀ ✧</div>
+  <div class="ganesh-aura-wrap">
+   <div class="ganesh-halo"></div>
+   <div class="ganesh-picture">
+    <img src="assets/ganesh-divya.webp" alt="Lord Ganesha Divya Roop" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+    <div class="ganesh-fallback">🙏</div>
+   </div>
+  </div>
+  <div class="ganesh-title hindi">मंगलमूर्ति गणेश</div>
+  <div class="ganesh-mantra">
+   <p>वक्रतुण्ड महाकाय</p>
+   <p>सूर्यकोटि समप्रभः</p>
+   <p>निर्विघ्नं कुरु मे देव</p>
+   <p>सर्वकार्येषु सर्वदा॥</p>
+  </div>
+  <div class="ganesh-divider">✧ ❀ ✧</div>
+  <p class="ganesh-blessing">With the divine blessings of Lord Ganesha and the eternal love of Radha Krishna, we invite you to witness the beginning of our forever.</p>
+  <button type="button" class="divine-button" onclick="enterWedding()">ENTER OUR CELEBRATION <span>♥</span></button>
+ </div>
+</section>
+
+<!-- MAIN WEDDING WEBSITE -->
+<main id="mainWebsite" class="hidden">
+ <div class="hero-strip">॥ RADHE RADHE ॥ · MAYANK WEDS KOKIL · ॥ RADHE RADHE ॥</div>
+
+ <!-- PAGE 4: COUNTDOWN REVEAL -->
+ <section id="countdownSection">
+  <div class="container center">
+   <div class="eyebrow reveal-step">The countdown to forever</div>
+   <div class="flower reveal-step">✿ ✧ ✿</div>
+   <h2 class="reveal-step">Our Wedding Day</h2>
+   <div class="date-badge reveal-step"><strong>Monday · 18 January 2027</strong></div>
+   <div class="countdown">
+    <div class="count"><strong id="days">00</strong><span>DAYS</span></div>
+    <div class="count"><strong id="hours">00</strong><span>HOURS</span></div>
+    <div class="count"><strong id="minutes">00</strong><span>MINUTES</span></div>
+    <div class="count"><strong id="seconds">00</strong><span>SECONDS</span></div>
+   </div>
+   <p class="serif reveal-step" style="font-size:21px;color:#aa7773">The beginning of our happily ever after.</p>
+  </div>
+ </section>
+
+ <!-- PAGE 5: TOGETHER FOREVER -->
+ <section id="couple">
+  <div class="container center">
+   <div class="eyebrow">Blessed in the sacred land of Vrindavan</div>
+   <div class="flower">🦚 ✧ 🪷</div>
+   <h2>Together, Forever</h2>
+   <p class="couple-intro">Just like Radha &amp; Krishna in Vrindavan, two souls unite under divine grace.</p>
+
+   <div class="coupleStage">
+  
+    <div class="person revealCouple">
+     <div class="person-symbol">🦚</div>
+     <div class="eyebrow">THE GROOM</div>
+     <h3>Mayank</h3>
+     <small>Son of<br>Reeta &amp; Rakesh Agrawal</small>
+    </div>
+    <div class="loveHeart" id="loveHeart">
+     <span>❤️</span>
+     <small>राधे कृष्ण</small>
+    </div>
+      <div class="person revealCouple">
+     <div class="person-symbol">🪷</div>
+     <div class="eyebrow">THE BRIDE</div>
+     <h3>Kokil</h3>
+     <small>Daughter of<br>Shalini &amp; Manoj Agrawal</small>
+    </div>
+   </div>
+
+   <div class="familyCards">
+    <div class="familyCard revealCouple">
+     <div class="eyebrow">GROOM'S GRANDPARENTS</div>
+     <h3>With blessings from</h3>
+     Late Mrs. Sushila Devi Agrawal<br>Late Shri Basantlal Agrawal
+    </div>
+    <div class="familyCard revealCouple">
+     <div class="eyebrow">BRIDE'S GRANDPARENTS</div>
+     <h3>With blessings from</h3>
+     Mrs. Omwati Agrawal<br>Late Shri Omprakash Agrawal
+    </div>
+   </div>
+
+   <div class="hashtag">#MAYANKKIKOKIL</div>
+  </div>
+ </section>
+
+ <!-- VRINDAVAN DREAM SCENE -->
+ <section class="vrindavan-dream">
+  <div class="dream-image" role="img" aria-label="Radha Krishna in Vrindavan"></div>
+  <div class="dream-content">
+   <div class="eyebrow">THE LAND OF ETERNAL LOVE</div>
+   <div class="hindi" style="font-size:30px">राधे राधे</div>
+   <h2>Where Love Becomes Divine</h2>
+   <p>In the sacred land of Mathura and Vrindavan, where Krishna's flute meets Radha's love, we begin our own beautiful journey.</p>
+   <div class="vrindavan-symbols"><span>🦚</span><span>🐄</span><span>🪷</span></div>
+   <p class="serif" style="font-size:23px">A little bit of heaven, a lifetime of togetherness.</p>
+  </div>
+  <div class="yamuna">
+   <div class="water-line"></div>
+   <div class="water-line second"></div>
+   <div id="diyas"></div>
+  </div>
+ </section>
+
+ <!-- SPLIT BRIDE & GROOM -->
+ <section id="twoSouls">
+  <div class="split-showcase">
+    <div class="split-panel groom-panel">
+    <div class="split-photo groom-photo" role="img" aria-label="Groom Mayank"></div>
+    <div class="split-text">
+     <div class="eyebrow">THE GROOM · MAYANK</div>
+     <h3>His Promise</h3>
+     <p>“In your smile I found my peace, in your heart I found my home. With Radha Krishna’s blessings, I walk into forever holding your hand.”</p>
+    </div>
+   </div>
+   <div class="split-panel bride-panel">
+    <div class="split-photo bride-photo" role="img" aria-label="Bride Kokil"></div>
+    <div class="split-text">
+     <div class="eyebrow">THE BRIDE · KOKIL</div>
+     <h3>Her Blessing</h3>
+     <p>“Every prayer led me to you, every dream began to shine with you. Together we begin a journey filled with love, faith, and endless joy.”</p>
+    </div>
+   </div>
+   
+  </div>
+ </section>
+
+ <!-- CELEBRATIONS -->
+ <section id="events">
+  <div class="container center">
+   <div class="eyebrow events-date-eyebrow"><strong>17 &amp; 18 January 2027</strong></div>
+   <div class="flower">✧ ❀ ✧</div>
+   <h2>The Celebration of Forever</h2>
+
+   <div class="brahma">
+    <div class="brahmaIcon">🪷</div>
+    <div class="hindi" style="font-size:26px">ब्रह्मा जी की दिव्य वाणी</div>
+    <h3>The Celebration Scroll</h3>
+    <p>Six beautiful celebrations, two families and one eternal promise.</p>
+    <p class="serif" style="font-size:21px">Let the divine celebrations unfold...</p>
+    <button type="button" class="btn" id="revealButton" onclick="revealCelebrations()">✨ REVEAL THE CELEBRATIONS</button>
+   </div>
+
+   <div class="eventList" id="eventList">
+    <article class="event haldi">
+     <img class="event-photo" src="assets/haldi.jpg" alt="Haldi Carnival" loading="lazy" onerror="this.style.display='none'">
+     <div class="event-body">
+      <small><strong>SUNDAY · 17 JANUARY 2027</strong></small>
+      <h3>🌸 Haldi Carnival</h3>
+      <div class="eventTime"><strong>12:00 PM onwards</strong></div>
+      <p>A colourful celebration of love, laughter and sunshine, hosted by the Agrawal Family.</p>
+      <div class="dressCode">
+       <div class="dress girls"><div style="font-size:30px">🩷</div><h4>For Girls</h4><strong>Pink</strong></div>
+       <div class="dress boys"><div style="font-size:30px">🤍</div><h4>For Boys</h4><strong>White / Ivory / Cream / Off-white</strong></div>
+      </div>
+     </div>
+    </article>
+
+    <article class="event ramayana">
+     <img class="event-photo" src="assets/ramayana.jpg" alt="Divya Ramayana" loading="lazy" onerror="this.style.display='none'">
+     <div class="event-body">
+      <small><strong>SUNDAY · 17 JANUARY 2027</strong></small>
+      <h3>🙏 Divya Ramayana</h3>
+      <div class="eventTime"><strong>6:00 PM</strong></div>
+      <p>Marathi Rang-Manch, Bombay. An evening of devotion and blessings.</p>
+     </div>
+    </article>
+
+    <article class="event sangeet">
+     <img class="event-photo" src="assets/sangeet.jpg" alt="Sangeet" loading="lazy" onerror="this.style.display='none'">
+     <div class="event-body">
+      <small><strong>SUNDAY · 17 JANUARY 2027</strong></small>
+      <h3>🎶 Sangeet</h3>
+      <div class="eventTime"><strong>7:00 PM</strong></div>
+      <p>Music, dance, laughter and unforgettable memories with our loved ones.</p>
+     </div>
+    </article>
+
+    <article class="event jaymala">
+     <img class="event-photo" src="assets/jaymala.jpg" alt="Jaymala Ceremony" loading="lazy" onerror="this.style.display='none'">
+     <div class="event-body">
+      <small><strong>MONDAY · 18 JANUARY 2027</strong></small>
+      <h3>💐 Jaymala</h3>
+      <div class="eventTime"><strong>12:00 PM</strong></div>
+      <p>A magical exchange of garlands marking the joyful beginning of our wedding vows.</p>
+     </div>
+    </article>
+
+    <article class="event phera">
+     <img class="event-photo" src="assets/phere.jpg" alt="Musical Phere" loading="lazy" onerror="this.style.display='none'">
+     <div class="event-body">
+      <small><strong>MONDAY · 18 JANUARY 2027</strong></small>
+      <h3>🪷 Musical Phere</h3>
+      <div class="eventTime"><strong>2:00 PM</strong></div>
+      <p>Seven sacred vows and a lifetime of togetherness.</p>
+     </div>
+    </article>
+
+    <article class="event reception">
+     <img class="event-photo" src="assets/reception.jpg" alt="Reception" loading="lazy" onerror="this.style.display='none'">
+     <div class="event-body">
+      <small><strong>MONDAY · 18 JANUARY 2027</strong></small>
+      <h3>✨ Reception</h3>
+      <div class="eventTime"><strong>7:00 PM</strong></div>
+      <p>An evening of happiness, blessings and celebration.</p>
+     </div>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <!-- VENUE -->
+ <section id="venue">
+  <div class="container center">
+   <div class="eyebrow">We look forward to welcoming you</div>
+   <div class="flower">🪷</div>
+   <h2>Meet Us in Vrindavan</h2>
+   <div class="venueCard">
+    <div class="temple">🛕</div>
+    <div class="eyebrow">THE WEDDING VENUE</div>
+    <h3>Annekaa Heights</h3>
+    <p>Chaar Dham, Chhatikara,<br>Vrindavan, Uttar Pradesh, India</p>
+    <p class="serif" style="font-size:20px">Your presence will make our celebration complete.</p>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Annekaa+Heights+Chaar+Dham+Chhatikara+Vrindavan+India" target="_blank" rel="noopener noreferrer">📍 GET DIRECTIONS</a>
+   </div>
+  </div>
+ </section>
+
+ <!-- GALLERY -->
+ <section id="gallery">
+  <div class="container center">
+   <div class="eyebrow">A thousand memories, one forever</div>
+   <div class="flower">❀ ✧ ❀</div>
+   <h2>Our Little World</h2>
+   <p class="gallery-caption">Every picture has a story. Every story leads to you.</p>
+   <div class="reelWindow" id="reelWindow">
+    <div class="reelTrack" id="reelTrack">
+     <img src="gallery/photo1.jpg" alt="Our memory 1" loading="lazy">
+     <img src="gallery/photo2.jpg" alt="Our memory 2" loading="lazy">
+     <img src="gallery/photo3.jpg" alt="Our memory 3" loading="lazy">
+     <img src="gallery/photo4.jpg" alt="Our memory 4" loading="lazy">
+     <img src="gallery/photo5.jpg" alt="Our memory 5" loading="lazy">
+     <img src="gallery/photo6.jpg" alt="Our memory 6" loading="lazy">
+     <img src="gallery/photo1.jpg" alt="Our memory 1" loading="lazy">
+     <img src="gallery/photo2.jpg" alt="Our memory 2" loading="lazy">
+     <img src="gallery/photo3.jpg" alt="Our memory 3" loading="lazy">
+     <img src="gallery/photo4.jpg" alt="Our memory 4" loading="lazy">
+     <img src="gallery/photo5.jpg" alt="Our memory 5" loading="lazy">
+     <img src="gallery/photo6.jpg" alt="Our memory 6" loading="lazy">
+    </div>
+   </div>
+   <p class="gallery-caption">Mayank ❤️ Kokil · #MayankKiKokil</p>
+  </div>
+ </section>
+
+ <!-- CLOSING -->
+ <section id="closing">
+  <img src="logo.webp" class="closing-logo" alt="K M logo">
+  <div class="eyebrow">WITH LOVE FROM THE AGRAWAL FAMILIES</div>
+  <div class="flower">✧ ❀ ✧</div>
+  <h2>Radhe Radhe</h2>
+  <p class="serif" style="font-size:24px">Your presence is our greatest blessing.</p>
+  <h2>Mayank Weds Kokil</h2>
+  <p><strong>18 January 2027</strong> · Vrindavan</p>
+  <div class="closing-heart">♥</div>
+  <p class="signature">Two souls. One promise. Forever.</p>
+  <p>#MayankKiKokil</p>
+  <div class="flower">✧ ❀ ✧</div>
+  <p style="font-size:10px;letter-spacing:3px">MADE WITH LOVE ❤️</p>
+ </section>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closePhoto()">
+ <button type="button" aria-label="Close photo" onclick="closePhoto()">×</button>
+ <img id="largePhoto" src="" alt="Wedding memory">
+</div>
+
+<nav id="navigation" class="hidden" aria-label="Primary sections">
+ <a href="#couple"><span>❤️</span>COUPLE</a>
+ <a href="#twoSouls"><span>🦚</span>US</a>
+ <a href="#events"><span>🪷</span>EVENTS</a>
+ <a href="#venue"><span>⌖</span>VENUE</a>
+ <a href="#gallery"><span>🖼️</span>GALLERY</a>
+</nav>
+
+<audio id="weddingAudio" src="assets/audio.mp4" preload="metadata" loop playsinline></audio>
+
+<button type="button" class="music-toggle muted hidden" id="musicToggle" aria-label="Toggle wedding background music" aria-pressed="false" onclick="toggleWeddingMusic()">
+ <span id="musicIcon">🔇</span>
+ <span id="musicLabel">Music</span>
+</button>
+
+<script>
+const opening = document.getElementById('opening');
+const envelopePage = document.getElementById('envelopePage');
+const ganeshReveal = document.getElementById('ganeshReveal');
+const mainWebsite = document.getElementById('mainWebsite');
+const navigation = document.getElementById('navigation');
+
+let ribbonUntied = false;
+function untieRibbon(){
+ if (ribbonUntied) return;
+ ribbonUntied = true;
+ document.getElementById('ribbonArea').classList.add('untied');
+ setTimeout(() => {
+  opening.classList.add('hidden');
+  envelopePage.classList.remove('hidden');
+  window.scrollTo(0, 0);
+ }, 750);
+}
+
+let envelopeOpening = false;
+function openEnvelope(e){
+ if (e) e.stopPropagation();
+ if (envelopeOpening) return;
+ envelopeOpening = true;
+ document.getElementById('envelope').classList.add('open');
+ setTimeout(() => {
+  envelopePage.classList.add('hidden');
+  ganeshReveal.classList.remove('hidden');
+  window.scrollTo(0, 0);
+ }, 900);
+}
+
+function enterWedding(){
+ ganeshReveal.classList.add('hidden');
+ mainWebsite.classList.remove('hidden');
+ navigation.classList.remove('hidden');
+ document.body.classList.remove('locked');
+ window.scrollTo(0, 0);
+ runCountdownReveal();
+ initReveals();
+ spawnDiyas();
+ spawnPetals();
+ startWeddingMusic();
+}
+
+function runCountdownReveal(){
+ document.querySelectorAll('#countdownSection .reveal-step').forEach((el, i) => {
+  setTimeout(() => el.classList.add('visible'), i * 150);
+ });
+ document.querySelectorAll('#countdownSection .count').forEach((el, i) => {
+  setTimeout(() => el.classList.add('visible'), 500 + i * 110);
+ });
+}
+
+const targetDate = new Date('2027-01-18T12:00:00+05:30').getTime();
+function updateCountdown(){
+ const diff = Math.max(0, targetDate - Date.now());
+ document.getElementById('days').textContent = String(Math.floor(diff / 86400000)).padStart(2,'0');
+ document.getElementById('hours').textContent = String(Math.floor(diff / 3600000) % 24).padStart(2,'0');
+ document.getElementById('minutes').textContent = String(Math.floor(diff / 60000) % 60).padStart(2,'0');
+ document.getElementById('seconds').textContent = String(Math.floor(diff / 1000) % 60).padStart(2,'0');
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+function initReveals(){
+ if (!('IntersectionObserver' in window)) {
+  document.querySelectorAll('.revealCouple, #loveHeart').forEach((el) => el.classList.add('visible'));
+  return;
+ }
+ const io = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+   if (e.isIntersecting) {
+    e.target.classList.add('visible');
+    io.unobserve(e.target);
+   }
+  });
+ }, {threshold:0.12});
+ document.querySelectorAll('.revealCouple, #loveHeart').forEach((el) => io.observe(el));
+}
+
+function revealCelebrations(){
+ const btn = document.getElementById('revealButton');
+ btn.disabled = true;
+ const cards = document.querySelectorAll('#eventList .event');
+ cards.forEach((card, i) => {
+  setTimeout(() => {
+   card.classList.add('show');
+   if (i === 0) card.scrollIntoView({behavior:'smooth', block:'nearest'});
+  }, i * 220);
+ });
+}
+
+function spawnDiyas(){
+ const wrap = document.getElementById('diyas');
+ if (!wrap || wrap.childElementCount) return;
+ [10, 45, 78].forEach((left, i) => {
+  const d = document.createElement('span');
+  d.className = 'diya';
+  d.textContent = '🪔';
+  d.style.left = left + '%';
+  d.style.animationDelay = (i * 2.5) + 's';
+  wrap.appendChild(d);
+ });
+}
+
+function spawnPetals(){
+ const glyphs = ['🌸','🪷','✨'];
+ setInterval(() => {
+  if (document.body.classList.contains('locked') || document.hidden) return;
+  const p = document.createElement('div');
+  p.className = 'petal';
+  p.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+  p.style.left = (Math.random() * 92) + 'vw';
+  p.style.fontSize = (14 + Math.random() * 10) + 'px';
+  document.body.appendChild(p);
+  setTimeout(() => p.remove(), 8000);
+ }, 1900);
+}
+
+const weddingAudio = document.getElementById('weddingAudio');
+const musicToggle = document.getElementById('musicToggle');
+const musicIcon = document.getElementById('musicIcon');
+const musicLabel = document.getElementById('musicLabel');
+let musicFadeTimer = null;
+
+function setMusicUi(playing){
+ musicToggle.classList.toggle('muted', !playing);
+ musicToggle.setAttribute('aria-pressed', String(playing));
+ musicIcon.textContent = playing ? '🎵' : '🔇';
+ musicLabel.textContent = playing ? 'Playing' : 'Music';
+}
+
+function fadeAudioTo(targetVolume, durationMs = 1200){
+ if (!weddingAudio) return;
+ clearInterval(musicFadeTimer);
+ const startVolume = weddingAudio.volume;
+ const steps = 20;
+ const stepTime = durationMs / steps;
+ let currentStep = 0;
+ musicFadeTimer = setInterval(() => {
+  currentStep += 1;
+  const progress = currentStep / steps;
+  weddingAudio.volume = Math.max(0, Math.min(1, startVolume + (targetVolume - startVolume) * progress));
+  if (currentStep >= steps) {
+   clearInterval(musicFadeTimer);
+   if (targetVolume === 0) weddingAudio.pause();
+  }
+ }, stepTime);
+}
+
+async function startWeddingMusic(){
+ if (!weddingAudio) return;
+ musicToggle.classList.remove('hidden');
+ try {
+  weddingAudio.volume = 0;
+  await weddingAudio.play();
+  setMusicUi(true);
+  fadeAudioTo(0.45, 1400);
+ } catch (err) {
+  setMusicUi(false);
+ }
+}
+
+function toggleWeddingMusic(){
+ if (!weddingAudio) return;
+ if (weddingAudio.paused) {
+  startWeddingMusic();
+ } else {
+  setMusicUi(false);
+  fadeAudioTo(0, 450);
+ }
+}
+
+document.addEventListener('visibilitychange', () => {
+ if (document.hidden && weddingAudio && !weddingAudio.paused) {
+  weddingAudio.dataset.wasPlaying = '1';
+  weddingAudio.pause();
+  setMusicUi(false);
+ } else if (!document.hidden && weddingAudio && weddingAudio.dataset.wasPlaying === '1') {
+  delete weddingAudio.dataset.wasPlaying;
+  startWeddingMusic();
+ }
+});
+
+document.querySelectorAll('#reelTrack img').forEach((img) => {
+ img.addEventListener('click', (e) => {
+  e.stopPropagation();
+  document.getElementById('largePhoto').src = img.src;
+  document.getElementById('lightbox').classList.add('active');
+ });
+});
+function closePhoto(){
+ document.getElementById('lightbox').classList.remove('active');
+}
+</script>
+</body>
+</html>
